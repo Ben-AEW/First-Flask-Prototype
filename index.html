@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>HTML</title>
+  
+  <!-- HTML -->
+  
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <header>
+            <h1 class="title">{{title}}</h1>
+            <nav>
+                <ul>
+                    {% for x in nav_list %}
+                        <li>{{x}}</li>
+                    {% endfor %}
+                </ul>
+            </nav>
+        </header>
+    </div>
+  <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
